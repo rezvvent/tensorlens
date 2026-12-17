@@ -1,0 +1,11 @@
+services:
+  tensorlens:
+    build: .
+    environment:
+      TENSORLENS_TOKEN: "${TENSORLENS_TOKEN:?Set a local TensorLens token before starting Compose}"
+    ports:
+      - "127.0.0.1:8765:8765"
+    volumes:
+      - tensorlens-data:/data
+volumes:
+  tensorlens-data:
