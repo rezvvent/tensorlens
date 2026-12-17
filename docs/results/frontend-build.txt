@@ -1,0 +1,13 @@
+
+> tensorlens-dashboard@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v6.4.6 building for production...
+transforming...
+✓ 1586 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.46 kB │ gzip:   0.31 kB
+dist/assets/index-QLPiz2oq.css    8.00 kB │ gzip:   2.67 kB
+dist/assets/index-DgLAlSWM.js   300.47 kB │ gzip: 100.96 kB
+✓ built in 3.09s

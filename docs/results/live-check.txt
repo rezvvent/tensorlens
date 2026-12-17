@@ -1,0 +1,100 @@
+{
+  "result": "pass",
+  "train": {
+    "run_id": "e46b8c97-625b-413b-880a-510bd9666985",
+    "steps": 80,
+    "loss": 1.021949052810669,
+    "accuracy": 0.703125,
+    "nonfinite_steps": [
+      30
+    ],
+    "loop_seconds": 2.5051711930000238,
+    "parameter_checksum": 35.312386771376964
+  },
+  "api_run_status": "completed",
+  "dropped": 0,
+  "persisted_events_by_type": {
+    "run_started": 1,
+    "hardware_stats": 1,
+    "heartbeat": 1,
+    "scalar_metric": 84,
+    "gradient_stats": 8,
+    "diagnostic_event": 8,
+    "run_finished": 1
+  },
+  "diagnostic_codes": [
+    "nonfinite_gradient",
+    "nonfinite_loss",
+    "training_slowdown"
+  ],
+  "db_journal_mode": "wal",
+  "ws_replay_after_sequence": 103,
+  "ws_replayed": [
+    104
+  ],
+  "dashboard_assets_served": 2
+}
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "torch": "2.16.0+cpu",
+  "python": "3.12.16",
+  "torch_threads": 1,
+  "endpoint": "http://127.0.0.1:39167",
+  "steps": 200,
+  "repeat": 5,
+  "width": 256,
+  "capture_every": 10,
+  "batch": 128,
+  "samples": [
+    {
+      "baseline_s": 0.3466713749999144,
+      "monitored_s": 0.5749558539998816,
+      "baseline_total_s": 0.3495863680000184,
+      "monitored_total_s": 0.9397290709998742,
+      "overhead_pct": 65.85039765686554,
+      "persisted_events_sequence": 224,
+      "dropped": 0
+    },
+    {
+      "baseline_s": 0.5741523980000238,
+      "monitored_s": 0.573235201999978,
+      "baseline_total_s": 0.5774679070000275,
+      "monitored_total_s": 0.9408833770000911,
+      "overhead_pct": -0.15974783058309017,
+      "persisted_events_sequence": 224,
+      "dropped": 0
+    },
+    {
+      "baseline_s": 0.45638328900008673,
+      "monitored_s": 0.6722952729999179,
+      "baseline_total_s": 0.4601725140000781,
+      "monitored_total_s": 1.0189180229999693,
+      "overhead_pct": 47.30935360777202,
+      "persisted_events_sequence": 224,
+      "dropped": 0
+    },
+    {
+      "baseline_s": 0.48941448199980186,
+      "monitored_s": 0.6927336970002216,
+      "baseline_total_s": 0.49535344800005987,
+      "monitored_total_s": 1.0361299450000843,
+      "overhead_pct": 41.54335894794834,
+      "persisted_events_sequence": 225,
+      "dropped": 0
+    },
+    {
+      "baseline_s": 0.47512615599998753,
+      "monitored_s": 0.658335592999947,
+      "baseline_total_s": 0.4861185539998587,
+      "monitored_total_s": 0.9950180570001521,
+      "overhead_pct": 38.56016653395196,
+      "persisted_events_sequence": 224,
+      "dropped": 0
+    }
+  ],
+  "median_baseline_s": 0.47512615599998753,
+  "median_monitored_s": 0.658335592999947,
+  "median_paired_overhead_pct": 41.54335894794834
+}
+
+PASS: run and all events survived the Uvicorn restart.

@@ -1,0 +1,62 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "torch": "2.16.0+cpu",
+  "python": "3.12.16",
+  "torch_threads": 1,
+  "endpoint": "http://127.0.0.1:37839",
+  "steps": 200,
+  "repeat": 5,
+  "width": 256,
+  "capture_every": 10,
+  "batch": 128,
+  "samples": [
+    {
+      "baseline_s": 0.43026421000013215,
+      "monitored_s": 0.7859012979999989,
+      "baseline_total_s": 0.43657287000019096,
+      "monitored_total_s": 1.9100532649999877,
+      "overhead_pct": 82.65551252793195,
+      "persisted_events_sequence": 225,
+      "dropped": 0
+    },
+    {
+      "baseline_s": 0.26073425300000963,
+      "monitored_s": 0.9561711170001672,
+      "baseline_total_s": 0.26514855099981105,
+      "monitored_total_s": 1.7035068870000032,
+      "overhead_pct": 266.7224793054451,
+      "persisted_events_sequence": 225,
+      "dropped": 0
+    },
+    {
+      "baseline_s": 0.44750635200011857,
+      "monitored_s": 0.9471143979999397,
+      "baseline_total_s": 0.45155425600000854,
+      "monitored_total_s": 2.153045986999814,
+      "overhead_pct": 111.6426713870843,
+      "persisted_events_sequence": 224,
+      "dropped": 0
+    },
+    {
+      "baseline_s": 0.32711636199996974,
+      "monitored_s": 0.7213913749999392,
+      "baseline_total_s": 0.3295709160001934,
+      "monitored_total_s": 2.365459197000064,
+      "overhead_pct": 120.53050803982894,
+      "persisted_events_sequence": 224,
+      "dropped": 0
+    },
+    {
+      "baseline_s": 0.3517169809999814,
+      "monitored_s": 1.1634105470000122,
+      "baseline_total_s": 0.35504820000005566,
+      "monitored_total_s": 1.7604126899998391,
+      "overhead_pct": 230.7803176554827,
+      "persisted_events_sequence": 225,
+      "dropped": 0
+    }
+  ],
+  "median_baseline_s": 0.3517169809999814,
+  "median_monitored_s": 0.9471143979999397,
+  "median_paired_overhead_pct": 120.53050803982894
+}
